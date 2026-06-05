@@ -1,0 +1,32 @@
+{
+  "name": "oura-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Oura Ring data (Oura API v2) — range-first tools with computed summaries, built to pair with fitness MCPs like Strava",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "oura-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whiteio/oura-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
